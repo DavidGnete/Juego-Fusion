@@ -1,0 +1,235 @@
+/* ===============================
+   Layout Utilities
+================================= */
+
+h1 {
+    color: #8a2be2;
+    font-weight: bold;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+.stimulus-text {
+    width: 150px;
+    border-color: #8a2be2;
+    border: 3px solid #8a2be2;
+    min-width: 180px;
+    min-height: 70px;
+    border-radius: 18px;
+}
+
+.container {
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#stage-instructions {
+    font-size: 30px;
+}
+
+#stage-intro {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#stage-title {
+    font-size: 30px;
+}
+
+.py-4 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.mt-2 {
+    margin-top: 0.5rem;
+}
+
+.mt-3 {
+    margin-top: 1rem;
+}
+
+.mt-4 {
+    margin-top: 1.5rem;
+}
+
+.d-none {
+    display: none !important;
+}
+
+.d-flex {
+    display: flex !important;
+}
+
+.justify-content-center {
+    justify-content: center !important;
+}
+
+.align-items-center {
+    align-items: center !important;
+}
+
+.gap-3 {
+    gap: 60px !important;
+}
+
+/* Typography */
+.text-center {
+    text-align: center;
+}
+
+.text-secondary {
+    color: #6c757d;
+}
+
+.fs-1 {
+    font-size: 2.5rem !important;
+}
+
+.fw-bold {
+    font-weight: 700 !important;
+}
+
+.h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Colors & Backgrounds */
+.bg-light {
+    background-color: #f8f9fa;
+}
+
+/* Buttons */
+.btn {
+    font-size: 1.3rem;
+        padding: 16px 38px;
+        margin-top: 30px;
+        cursor: pointer;
+        background: #ffffff;
+        color: #000000;
+        border-color: #8a2be2;
+        border-radius: 12px;
+        font-weight: bold;
+        transition: background 0.2s;
+        box-shadow: 0 2px 8px rgba(138, 43, 226, 0.08);
+        gap: 50px;
+   
+}
+
+
+
+.btn-custom:hover,
+.btn-custom:focus {
+    background-color: #8a2be2;
+    border-color: #8a2be2;
+    outline: none;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .2);
+}
+
+.btn:active {
+    transform: translateY(1px) scale(0.96);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .3);
+}
+
+/* Bounce */
+@keyframes click-bounce {
+    0% {
+        transform: scale(1);
+    }
+
+    30% {
+        transform: scale(0.9);
+    }
+
+    60% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.btn-bounce {
+    animation: click-bounce 0.2s ease;
+}
+
+/* Stimuli */
+#stimulus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.stimulus-box {
+    width: min(800px, 90%);
+    height: 200px;
+    border-radius: 20px;
+    background: transparent;
+}
+
+.stimulus-text {
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.stimulus-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+}
+
+.color-red {
+    background-color: red;
+}
+
+.color-blue {
+    background-color: blue;
+}
+
+.color-yellow {
+    background-color: yellow;
+}
+
+.color-green {
+    background-color: green;
+}
+
+.stimulus-sign {
+    font-size: 100px;
+    font-weight: bold;
+}
+
+/* Color buttons overrides */
+.btn.color-red {
+    background-color: red !important;
+    color: #fff !important;
+    border-color: red !important;
+}
+
+.btn.color-blue {
+    background-color: blue !important;
+    color: #fff !important;
+    border-color: blue !important;
+}
+
+.btn btn-custom{
+    background-color: #db0c85 !important;
+    color: #f30ae7 !important;
+    border-color: #ff0898 !important;
+}
